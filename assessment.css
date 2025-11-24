@@ -1,0 +1,16 @@
+body {
+  background-color: #6acaf3;
+  color: #312f2f;
+  width: 500px;
+  margin-right: auto;
+  margin-left: auto;
+}
+button {
+  color:  #312f2f;
+  padding: 5px 20px;
+  background-color: #8fe787;
+  border-style: none;
+}
+input {
+  height: 20px;
+}
